@@ -28,13 +28,6 @@
     "image": "https://my-badges.github.io/my-badges/old-issue-1.png"
   },
   {
-    "id": "this-is-fine",
-    "tier": 0,
-    "desc": "I merged a PR with failing checks",
-    "body": "Pull requests:\n\n- <a href=\"https://github.com/Rignchen/yog-wiki/pull/6\">#6</a>: refactor: open/close group by default based on the depth\n- <a href=\"https://github.com/Rignchen/yog-wiki/pull/4\">#4</a>: feature/asside",
-    "image": "https://my-badges.github.io/my-badges/this-is-fine.png"
-  },
-  {
     "id": "public-keys-4",
     "tier": 4,
     "desc": "I have four public keys",
